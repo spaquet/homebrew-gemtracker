@@ -5,21 +5,21 @@
 class Gemtracker < Formula
   desc "An interactive TUI for analyzing Ruby gem dependencies and security risks"
   homepage "https://github.com/spaquet/gemtracker"
-  version "1.4.0"
+  version "1.4.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/spaquet/gemtracker/releases/download/v1.4.0/gemtracker_1.4.0_darwin_amd64.tar.gz"
-      sha256 "7533e7166ddb8cf3f270353f05c7951ca658e5d79245368b4f45ae8911c7d152"
+      url "https://github.com/spaquet/gemtracker/releases/download/v1.4.1/gemtracker_1.4.1_darwin_amd64.tar.gz"
+      sha256 "ac8da7b862e28fd36eb58582a000f8532f311098c324364241773d96177c743e"
 
       define_method(:install) do
         bin.install "gemtracker"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/spaquet/gemtracker/releases/download/v1.4.0/gemtracker_1.4.0_darwin_arm64.tar.gz"
-      sha256 "bc9803b0343eae084aa90b6457f1ef3a93c7c01340ea16e5d16a5ebb4a8e4cc7"
+      url "https://github.com/spaquet/gemtracker/releases/download/v1.4.1/gemtracker_1.4.1_darwin_arm64.tar.gz"
+      sha256 "d1d7995d570da0db97a9f03d0326a97461e83c9b2c26bc65790b250207bd84ff"
 
       define_method(:install) do
         bin.install "gemtracker"
@@ -29,15 +29,15 @@ class Gemtracker < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/spaquet/gemtracker/releases/download/v1.4.0/gemtracker_1.4.0_linux_amd64.tar.gz"
-      sha256 "d99f51abad09135daf2fad4e5357ada1ab496b6dac483246d40986ae7aa8391b"
+      url "https://github.com/spaquet/gemtracker/releases/download/v1.4.1/gemtracker_1.4.1_linux_amd64.tar.gz"
+      sha256 "ef062deff9da4a4746eba0d14d0213ce478780a171f134ea932d0ebb2cb2c4c7"
       define_method(:install) do
         bin.install "gemtracker"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/spaquet/gemtracker/releases/download/v1.4.0/gemtracker_1.4.0_linux_arm64.tar.gz"
-      sha256 "384413873d90e7408bc09bea682882e3555f82a7218e6a303a7483ab4cf6ad73"
+      url "https://github.com/spaquet/gemtracker/releases/download/v1.4.1/gemtracker_1.4.1_linux_arm64.tar.gz"
+      sha256 "8d6f4d22a0be3f29baec6e3f69111ad8a4d9003297f9e48abd86892531e11981"
       define_method(:install) do
         bin.install "gemtracker"
       end
